@@ -136,6 +136,12 @@ PR. Everything below only happens then.
 
 ## Confirmed broken: reset and reassign
 
+### Check there is a Copilot License and Usage available
+If according tools are available, check if Copilot usage remains for the
+current billing period. If no tools are available, skip this step and
+continue. If there are, check if usage is still remaining, if not, abort.
+Do not treat this as an error.
+
 ### Find the issue behind it
 
 Coding-agent PRs consistently reference the issue that triggered them
