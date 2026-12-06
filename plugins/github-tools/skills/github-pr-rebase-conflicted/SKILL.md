@@ -121,6 +121,9 @@ it.
 Post the drafted instruction as a single comment on the PR. This is the
 only mutation this skill performs.
 
+If a comment like this already exists, but it is older than 72h, repeat
+the comment. Then apparently it has not worked.
+
 This task is fire-and-forget: the agent works asynchronously, so the
 rest of *this* run still sees the current, still-conflicted head. A
 later run of this skill picks up the fix once it's pushed.
